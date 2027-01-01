@@ -26,3 +26,7 @@ Clipze mengubah satu video panjang (unggahan file atau URL publik) menjadi beber
 - PRD dan dokumen lintas repo tinggal di repo ini.
 - Kontrak API publik dimiliki `clipze-be`; `clipze-fe` merujuk ke sana.
 - Kalau ada dokumen yang bertentangan dengan PRD atau kode, buka issue/PR untuk menyelaraskannya.
+
+## License
+
+[MIT](LICENSE) © 2027 A.A.Angga Widiana Putra
