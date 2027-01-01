@@ -1,0 +1,8 @@
+# Repositori kode terpisah (di-clone di dalam folder ini secara lokal)
+clipze-be/
+clipze-fe/
+
+# Perkakas lokal
+.opencode/
+.github/
+.ruff_cache/
