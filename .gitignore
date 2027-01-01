@@ -6,3 +6,4 @@ clipze-fe/
 .opencode/
 .github/
 .ruff_cache/
+.playwright-mcp/

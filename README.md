@@ -8,6 +8,10 @@ Clipze mengubah satu video panjang (unggahan file atau URL publik) menjadi beber
 | [`clipze-fe`](https://github.com/anggawidiana/clipze-fe) | Frontend: aplikasi web React + Vite + TypeScript |
 | `clipze-docs` (repo ini) | PRD, peta dokumentasi, catatan lintas repo |
 
+## Pratinjau
+
+![Project detail Clipze: klip hasil generate dengan subtitle, title card, caption, dan hashtag](https://raw.githubusercontent.com/anggawidiana/clipze-fe/master/docs/screenshots/project-detail.png)
+
 ## Peta dokumen
 
 | Dokumen | Lokasi | Peran |
